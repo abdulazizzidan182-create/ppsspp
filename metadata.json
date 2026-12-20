@@ -1,0 +1,6 @@
+{
+  "name": "PPSSPP Hub",
+  "description": "PPSSPP-inspired PSP emulator hub, ISO/CSO metadata library, playable homebrew arcade engine, save states, and customizable touch gamepad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
